@@ -1,1 +1,2 @@
-Learning Git workflows with Feature A
+<<<<<<< HEAD
+Learning Git workflows with Feature A and Feature B.
