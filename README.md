@@ -1,1 +1,1 @@
-Learning Git workflows.
+Learning Git workflows with Feature B.
